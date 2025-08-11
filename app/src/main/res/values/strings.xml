@@ -1,0 +1,27 @@
+<resources>
+    <string name="app_name">My Application8</string>
+    <string name="ing1">Соус</string>
+    <string name="ing2">Томаты</string>
+    <string name="ing3">Лук</string>
+    <string name="ing4">Ветчина</string>
+    <string name="ing5">Куриная грудка</string>
+    <string name="ing6">Маслины</string>
+    <string name="ing7">Сыр</string>
+    <string name="ing8">Укроп</string>
+
+    <string name="cat">Кошка</string>
+    <string name="dog">Собака</string>
+    <string name="cow">Корова</string>
+    <string name="frog">Лягушка</string>
+    <string name="duck">Утка</string>
+    <string name="g1">Мяу</string>
+    <string name="g2">Гав</string>
+    <string name="g3">Мууу</string>
+    <string name="g4">Ква Ква</string>
+    <string name="g5">Кря Кря</string>
+
+    <string name="str6">Не лает, не кусает, а в дом не пускает? </string>
+    <string name="str7">Замок</string>
+    <string name="str8">Показать ответ</string>
+
+</resources>
